@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Área Comité — Agrupamento 119</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <main class="admin-container">
+    <header class="admin-header">
+      <h1>Área Comité — Respostas do Inquérito</h1>
+      <div class="top-actions">
+        <a class="btn" href="index.html">Voltar ao Inquérito</a>
+        <input id="search" placeholder="Procurar (texto livre)..." />
+        <button id="btnExport" class="btn">Exportar CSV</button>
+        <label class="btn file-label">Importar CSV
+          <input id="fileImport" type="file" accept=".csv" />
+        </label>
+        <button id="btnClear" class="btn danger">Limpar tudo</button>
+        <button id="btnLogout" class="btn">Sair</button>
+      </div>
+    </header>
+
+    <section class="summary card" id="summary"></section>
+
+    <section class="table-wrap card">
+      <table id="respTable">
+        <thead id="thead"></thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </section>
+
+    <footer class="admin-foot">
+      <small>Dados armazenados localmente no browser (localStorage). Para acesso centralizado implemente um endpoint/Google Sheets.</small>
+    </footer>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>

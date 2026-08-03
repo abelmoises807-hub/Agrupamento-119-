@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Membros — Inquérito Agrupamento 119</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top">
+      <div class="logo-wrap"><img src="imagens/logo.png" alt="Logo" class="logo" /></div>
+      <div class="title-wrap">
+        <h1>Membros — Inquérito</h1>
+        <p class="lead">Secção: Lobitos / Exploradores / Pioneiros / Caminheiros</p>
+      </div>
+      <div class="header-actions"><a href="index.html" class="btn-small">Voltar</a></div>
+    </header>
+
+    <form id="formMembros" class="card">
+      <fieldset>
+        <legend>Dados</legend>
+        <label>Nome (opcional): <input type="text" name="m_nome" /></label>
+        <label>Idade: <input type="number" name="m_idade" min="6" /></label>
+        <label>Secção: <input type="text" name="m_seccao" /></label>
+        <label>Tempo no Agrupamento: <input type="text" name="m_tempo" /></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Participação</legend>
+        <label>Faltou a quantas atividades este ano? <input type="number" name="m_faltas" min="0" /></label>
+        <label>Porque costuma faltar? <input type="text" name="m_porquefaltar" /></label>
+        <label>Participa nas tarefas da sua secção?
+          <select name="m_participa_tarefas"><option>Sim</option><option>Não</option><option>Às vezes</option></select>
+        </label>
+        <label>Ajuda os colegas?
+          <select name="m_ajuda"><option>Sim</option><option>Não</option><option>Às vezes</option></select>
+        </label>
+        <label>Respeita os dirigentes?
+          <select name="m_respeita"><option>Sim</option><option>Não</option><option>Às vezes</option></select>
+        </label>
+        <label>Usa corretamente o uniforme?
+          <select name="m_uniforme"><option>Sim</option><option>Não</option><option>Às vezes</option></select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Os dirigentes — Avalie</legend>
+        <label>Tratam todos com respeito: <select name="m_r_trato"><option>Sim</option><option>Não</option><option>Às vezes</option></select></label>
+        <label>Organizam boas atividades: <select name="m_r_atividades"><option>Sim</option><option>Não</option><option>Às vezes</option></select></label>
+        <label>Sabem ouvir: <select name="m_r_ouvir"><option>Sim</option><option>Não</option><option>Às vezes</option></select></label>
+        <label>Explicam claramente: <select name="m_r_explicam"><option>Sim</option><option>Não</option><option>Às vezes</option></select></label>
+        <label>São justos: <select name="m_r_justos"><option>Sim</option><option>Não</option><option>Às vezes</option></select></label>
+        <label>Dão o exemplo: <select name="m_r_exemplo"><option>Sim</option><option>Não</option><option>Às vezes</option></select></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Espírito Escutista</legend>
+        <label>Sente‑se integrado? <select name="m_integrado"><option>Sim</option><option>Não</option><option>Mais ou menos</option></select></label>
+        <label>Tem amigos no Agrupamento? <select name="m_amigos"><option>Sim</option><option>Não</option></select></label>
+        <label>Já pensou em desistir? <select name="m_desistir"><option>Sim</option><option>Não</option></select></label>
+        <label>Porquê? <input type="text" name="m_porquedesistir" /></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Melhorias</legend>
+        <label>O que mais gosta no Agrupamento? <textarea name="m_gosto"></textarea></label>
+        <label>O que mudaria? <textarea name="m_mudaria"></textarea></label>
+        <label>Como pode ajudar mais? <textarea name="m_ajudar"></textarea></label>
+      </fieldset>
+
+      <div class="actions">
+        <button type="button" id="download">Descarregar resposta (CSV)</button>
+        <button type="submit" id="submit">Enviar</button>
+        <a href="admin.html" class="btn-small">Área Comité</a>
+      </div>
+      <div id="status" class="muted" style="margin-top:10px"></div>
+    </form>
+
+    <footer class="card small"><small>Obrigado — Sempre Alerta para Servir. ⚜️</small></footer>
+  </main>
+
+  <script src="form-submit.js"></script>
+</body>
+</html>

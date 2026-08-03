@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dirigentes — Inquérito Agrupamento 119</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top">
+      <div class="logo-wrap"><img src="imagens/logo.png" alt="Logo" class="logo" /></div>
+      <div class="title-wrap">
+        <h1>Dirigentes — Inquérito</h1>
+        <p class="lead">Responda com honestidade. Os dados são confidenciais.</p>
+      </div>
+      <div class="header-actions"><a href="index.html" class="btn-small">Voltar</a></div>
+    </header>
+
+    <form id="formDir" class="card">
+      <!-- Dados Gerais -->
+      <fieldset>
+        <legend>Dados Gerais</legend>
+        <label>Nome (opcional): <input type="text" name="dir_nome" /></label>
+        <label>Função: <input type="text" name="dir_funcao" /></label>
+        <label>Secção: <input type="text" name="dir_seccao" /></label>
+        <label>Anos como dirigente: <input type="number" name="dir_anos" min="0" /></label>
+      </fieldset>
+
+      <!-- A. Compromisso -->
+      <fieldset>
+        <legend>A. Compromisso</legend>
+        <label>1. Taxa de presença:
+          <select name="d_presenca">
+            <option>Superior a 90%</option>
+            <option>Entre 75% e 90%</option>
+            <option>Entre 50% e 74%</option>
+            <option>Inferior a 50%</option>
+          </select>
+        </label>
+        <label>2. Informa atempadamente?
+          <select name="d_aviso"><option>Sempre</option><option>Frequentemente</option><option>Algumas vezes</option><option>Raramente</option><option>Nunca</option></select>
+        </label>
+        <label>3. Cumpre prazos?
+          <select name="d_prazos"><option>Sempre</option><option>Frequentemente</option><option>Algumas vezes</option><option>Raramente</option><option>Nunca</option></select>
+        </label>
+        <label>4. Prepara previamente?
+          <select name="d_preparacao"><option>Sempre</option><option>Frequentemente</option><option>Algumas vezes</option><option>Raramente</option><option>Nunca</option></select>
+        </label>
+        <label>5. Participa nas reuniões?
+          <select name="d_reunioes"><option>Sempre</option><option>Frequentemente</option><option>Algumas vezes</option><option>Raramente</option><option>Nunca</option></select>
+        </label>
+      </fieldset>
+
+      <!-- B. Liderança -->
+      <fieldset>
+        <legend>B. Liderança — Classifique 1 a 5</legend>
+        <div class="grid">
+          <label>Dou exemplo aos jovens: <input type="number" name="d_exemplo" min="1" max="5" /></label>
+          <label>Sou pontual: <input type="number" name="d_pontual" min="1" max="5" /></label>
+          <label>Cumpro compromissos: <input type="number" name="d_compromissos" min="1" max="5" /></label>
+          <label>Promovo o espírito escutista: <input type="number" name="d_espirito" min="1" max="5" /></label>
+          <label>Sei trabalhar em equipa: <input type="number" name="d_equipa" min="1" max="5" /></label>
+          <label>Aceito críticas: <input type="number" name="d_criticas" min="1" max="5" /></label>
+          <label>Colaboro com outras secções: <input type="number" name="d_colaboro" min="1" max="5" /></label>
+          <label>Incentivo novos dirigentes: <input type="number" name="d_incentivo" min="1" max="5" /></label>
+          <label>Demonstro disponibilidade: <input type="number" name="d_disponibilidade" min="1" max="5" /></label>
+        </div>
+      </fieldset>
+
+      <!-- C. Organização -->
+      <fieldset>
+        <legend>C. Organização</legend>
+        <label>Planeamento anual: <select name="d_planeamento"><option>Bom</option><option>Médio</option><option>Fraco</option></select></label>
+        <label>Organização das atividades: <select name="d_organizacao"><option>Bom</option><option>Médio</option><option>Fraco</option></select></label>
+        <label>Gestão do material: <select name="d_material"><option>Bom</option><option>Médio</option><option>Fraco</option></select></label>
+        <label>Distribuição das responsabilidades: <select name="d_responsabilidades"><option>Bom</option><option>Médio</option><option>Fraco</option></select></label>
+        <label>Comunicação interna: <select name="d_comunicacao"><option>Bom</option><option>Médio</option><option>Fraco</option></select></label>
+        <label>Funcionamento das reuniões: <select name="d_reunioes_func"><option>Bom</option><option>Médio</option><option>Fraco</option></select></label>
+        <label>Apoio prestado pelo Comité: <select name="d_apoio"><option>Bom</option><option>Médio</option><option>Fraco</option></select></label>
+      </fieldset>
+
+      <!-- D. Cultura de Responsabilidade -->
+      <fieldset>
+        <legend>D. Cultura de Responsabilidade</legend>
+        <label><select name="d_todos_cumprem"><option>Totalmente de acordo</option><option>De acordo</option><option>Neutro</option><option>Em desacordo</option><option>Totalmente em desacordo</option></select> Todos os dirigentes cumprem as responsabilidades assumidas.</label>
+        <label><select name="d_excesso_trabalho"><option>Concordo</option><option>Neutro</option><option>Discordo</option></select> Existe excesso de trabalho concentrado em poucos dirigentes.</label>
+        <label><select name="d_tarefas_pendentes"><option>Concordo</option><option>Neutro</option><option>Discordo</option></select> Algumas tarefas ficam regularmente por cumprir.</label>
+        <label><select name="d_falta_compromisso"><option>Concordo</option><option>Neutro</option><option>Discordo</option></select> Existe falta de compromisso de alguns dirigentes.</label>
+        <label><select name="d_avaliacao_anual"><option>Concordo</option><option>Neutro</option><option>Discordo</option></select> O desempenho dos dirigentes deveria ser avaliado anualmente.</label>
+        <label><select name="d_distribuicao_justa"><option>Concordo</option><option>Neutro</option><option>Discordo</option></select> A distribuição das funções é justa.</label>
+        <label><select name="d_responsabilizacao"><option>Concordo</option><option>Neutro</option><option>Discordo</option></select> Existe responsabilização quando tarefas não são cumpridas.</label>
+      </fieldset>
+
+      <!-- E. Recursos Humanos -->
+      <fieldset>
+        <legend>E. Recursos Humanos</legend>
+        <div class="checkbox-grid">
+          <label><input type="checkbox" name="d_rh[]" value="Falta de dirigentes" /> Falta de dirigentes</label>
+          <label><input type="checkbox" name="d_rh[]" value="Falta de formação" /> Falta de formação</label>
+          <label><input type="checkbox" name="d_rh[]" value="Falta de liderança" /> Falta de liderança</label>
+          <label><input type="checkbox" name="d_rh[]" value="Pouca colaboração" /> Pouca colaboração</label>
+          <label><input type="checkbox" name="d_rh[]" value="Pouca comunicação" /> Pouca comunicação</label>
+          <label><input type="checkbox" name="d_rh[]" value="Falta de planeamento" /> Falta de planeamento</label>
+          <label><input type="checkbox" name="d_rh[]" value="Falta de motivação" /> Falta de motivação</label>
+          <label><input type="checkbox" name="d_rh[]" value="Excesso de responsabilidades" /> Excesso de responsabilidades</label>
+          <label><input type="checkbox" name="d_rh[]" value="Outro" /> Outro: <input type="text" name="d_rh_outro" /></label>
+        </div>
+      </fieldset>
+
+      <!-- F. Autoavaliação -->
+      <fieldset>
+        <legend>F. Autoavaliação</legend>
+        <label>Qual foi o seu maior contributo para o Agrupamento este ano?<textarea name="d_contributo"></textarea></label>
+        <label>Qual foi a sua maior dificuldade?<textarea name="d_dificuldade"></textarea></label>
+        <label>O que se compromete a melhorar no próximo ano?<textarea name="d_compromisso"></textarea></label>
+        <label>Que apoio espera do Comité?<textarea name="d_apoio_espera"></textarea></label>
+      </fieldset>
+
+      <!-- G. Avaliação Geral -->
+      <fieldset>
+        <legend>G. Avaliação Geral (0 a 10)</legend>
+        <label>Organização geral: <input type="number" name="d_org_geral" min="0" max="10" /></label>
+        <label>Espírito de equipa: <input type="number" name="d_esp_equipa" min="0" max="10" /></label>
+        <label>Compromisso dos dirigentes: <input type="number" name="d_comp_dir" min="0" max="10" /></label>
+        <label>Comunicação: <input type="number" name="d_comunicacao_geral" min="0" max="10" /></label>
+        <label>Funcionamento do Comité: <input type="number" name="d_func_comite" min="0" max="10" /></label>
+        <label>Qualidade das atividades: <input type="number" name="d_qual_ativ" min="0" max="10" /></label>
+      </fieldset>
+
+      <div class="actions">
+        <button type="button" id="download">Descarregar resposta (CSV)</button>
+        <button type="submit" id="submit">Enviar</button>
+        <a href="admin.html" class="btn-small">Área Comité</a>
+      </div>
+      <div id="status" class="muted" style="margin-top:10px"></div>
+    </form>
+
+    <footer class="card small"><small>Obrigado — Sempre Alerta para Servir. ⚜️</small></footer>
+  </main>
+
+  <script src="form-submit.js"></script>
+</body>
+</html>

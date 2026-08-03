@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Inquérito Oficial - Agrupamento 119</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top">
+      <div class="logo-wrap" aria-hidden="true">
+        <img src="imagens/logo.png" alt="Logo Agrupamento 119" class="logo" id="logoImg" />
+      </div>
+      <div class="title-wrap">
+        <h1>Inquérito Oficial de Diagnóstico e Melhoria — Agrupamento 119</h1>
+        <p class="lead">Escolha a sua categoria para preencher o inquérito.</p>
+        <div class="header-actions">
+          <a class="link-doc" href="documentos/questionario.pdf" target="_blank" rel="noopener">Ver/Descarregar PDF</a>
+          <a href="admin.html" class="btn-small" title="Área Comité">Área Comité</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Passo 1 — Identifique‑se</h2>
+      <label for="responder">Quem está a responder?</label>
+      <select id="responder" name="responder">
+        <option value="">— Selecionar —</option>
+        <option value="dirigente">Dirigente</option>
+        <option value="membro">Membro (Lobito / Explorador / Pioneiro / Caminheiro)</option>
+        <option value="encarregado">Encarregado de Educação</option>
+      </select>
+      <div style="margin-top:12px">
+        <button id="btnContinuar" class="btn-small" disabled>Continuar</button>
+      </div>
+    </section>
+
+    <footer class="card small">
+      <small>Criado para Agrupamento 119 — inquérito de diagnóstico e melhoria.</small>
+    </footer>
+  </main>
+
+  <script>
+    const select = document.getElementById('responder');
+    const btn = document.getElementById('btnContinuar');
+    select.addEventListener('change', () => btn.disabled = !select.value);
+    btn.addEventListener('click', () => {
+      const v = select.value;
+      if (v === 'dirigente') location.href = 'dirigentes.html';
+      else if (v === 'membro') location.href = 'membros.html';
+      else if (v === 'encarregado') location.href = 'encarregados.html';
+    });
+  </script>
+</body>
+</html>

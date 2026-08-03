@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Encarregados — Inquérito Agrupamento 119</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top">
+      <div class="logo-wrap"><img src="imagens/logo.png" alt="Logo" class="logo" /></div>
+      <div class="title-wrap">
+        <h1>Encarregados — Inquérito</h1>
+        <p class="lead">A sua colaboração é importante.</p>
+      </div>
+      <div class="header-actions"><a href="index.html" class="btn-small">Voltar</a></div>
+    </header>
+
+    <form id="formEnc" class="card">
+      <fieldset>
+        <legend>Dados</legend>
+        <label>Nome (opcional): <input type="text" name="e_nome" /></label>
+        <label>Secção do educando: <input type="text" name="e_seccao" /></label>
+        <label>Número de filhos no Agrupamento: <input type="number" name="e_nfilhos" min="0" /></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>A. Comunicação</legend>
+        <label>Recebe toda a informação necessária?
+          <select name="e_info_necessaria"><option>Sempre</option><option>Na maior parte</option><option>Raramente</option></select>
+        </label>
+        <label>A informação chega com antecedência?
+          <select name="e_antecedencia"><option>Sempre</option><option>Na maior parte</option><option>Raramente</option></select>
+        </label>
+        <label>Os dirigentes respondem quando contactados?
+          <select name="e_respondem"><option>Sempre</option><option>Na maior parte</option><option>Raramente</option></select>
+        </label>
+        <label>A comunicação é clara?
+          <select name="e_comunicacao_clara"><option>Sempre</option><option>Na maior parte</option><option>Raramente</option></select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>B. Confiança</legend>
+        <label>Confiança nos dirigentes: <select name="e_confiança"><option>Alta</option><option>Média</option><option>Baixa</option></select></label>
+        <label>Segurança das atividades: <select name="e_segurança"><option>Alta</option><option>Média</option><option>Baixa</option></select></label>
+        <label>Qualidade da organização: <select name="e_qualidade_org"><option>Alta</option><option>Média</option><option>Baixa</option></select></label>
+        <label>Cumprimento dos horários: <select name="e_horarios"><option>Bom</option><option>Regular</option><option>Fraco</option></select></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>C. Participação Familiar</legend>
+        <label>Participa nas reuniões? <select name="e_part_reunioes"><option>Sempre</option><option>Às vezes</option><option>Nunca</option></select></label>
+        <label>Participa nas atividades quando solicitado? <select name="e_part_ativ"><option>Sempre</option><option>Às vezes</option><option>Nunca</option></select></label>
+        <label>Responde aos pedidos do Agrupamento? <select name="e_responde_pedidos"><option>Sempre</option><option>Às vezes</option><option>Nunca</option></select></label>
+        <label>Acompanha o percurso do educando? <select name="e_acompanha"><option>Sempre</option><option>Às vezes</option><option>Nunca</option></select></label>
+        <label>Conversa sobre as atividades depois de cada encontro? <select name="e_conversa"><option>Sempre</option><option>Às vezes</option><option>Nunca</option></select></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>D. Compromisso Familiar</legend>
+        <label>Incentivo o meu educando a participar: <select name="e_incentivo"><option>Sempre</option><option>Às vezes</option><option>Nunca</option></select></label>
+        <label>Ajudo a cumprir horários: <select name="e_ajudo_horario"><option>Sempre</option><option>Às vezes</option><option>Nunca</option></select></label>
+        <label>Ajudo a preparar o uniforme: <select name="e_prepara_uniforme"><option>Sempre</option><option>Às vezes</option><option>Nunca</option></select></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>E. Problemas</legend>
+        <div class="checkbox-grid">
+          <label><input type="checkbox" name="e_problemas[]" value="Comunicação" /> Comunicação</label>
+          <label><input type="checkbox" name="e_problemas[]" value="Organização" /> Organização</label>
+          <label><input type="checkbox" name="e_problemas[]" value="Pouco envolvimento das famílias" /> Pouco envolvimento das famílias</label>
+          <label><input type="checkbox" name="e_problemas[]" value="Recursos financeiros" /> Recursos financeiros</label>
+          <label><input type="checkbox" name="e_problemas[]" value="Material" /> Material</label>
+          <label><input type="checkbox" name="e_problemas[]" value="Outro" /> Outro: <input type="text" name="e_problemas_outro" /></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>F. Sugestões</legend>
+        <label>O que o Comité deveria melhorar? <textarea name="e_sugestao_melhorar"></textarea></label>
+        <label>Como pode a sua família colaborar mais? <textarea name="e_colaborar"></textarea></label>
+        <label>Assunto importante para o Comité: <textarea name="e_assunto_importante"></textarea></label>
+      </fieldset>
+
+      <div class="actions">
+        <button type="button" id="download">Descarregar resposta (CSV)</button>
+        <button type="submit" id="submit">Enviar</button>
+        <a href="admin.html" class="btn-small">Área Comité</a>
+      </div>
+      <div id="status" class="muted" style="margin-top:10px"></div>
+    </form>
+
+    <footer class="card small"><small>Obrigado — Sempre Alerta para Servir. ⚜️</small></footer>
+  </main>
+
+  <script src="form-submit.js"></script>
+</body>
+</html>
